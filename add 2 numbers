@@ -1,0 +1,12 @@
+# Input name from user, save as userName
+userName = input()
+#Input number from user, save as userNumber1
+userNumber1 = int(input())
+# Input second number from user, save as userNumber2
+userNumber2 = int(input())
+# Add userNumber1 and userNumber2, save as numberTotal
+numberTotal = userNumber1 + userNumber2
+# Output phrase Your total followed by username
+print("Your total,", username)
+# Output numberTotal
+print(numberTotal)
